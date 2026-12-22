@@ -137,10 +137,11 @@ body {
 }
 @media (max-width: 600px) {
   .founder-img {
-  width: 315px;
-  border-radius: 0px;
+    width: 315px;
+  border-radius: 0px
+  }
 }
-}
+
 .text {
   max-width: 560px;
   text-align: left;
@@ -365,17 +366,6 @@ width: auto;
   color: #fff;
   text-align:left;
   }
-}@media (max-width: 600px) {
-   .contact-form input,
-  .contact-form textarea {width: 60%;
-  max-width:500px;
-  padding: 10px;
-  border: none;
-  border-radius: 5px;
-  background-color: #000;
-  color: #fff;
-  text-align:left;
-  }
 }
 .contact-form textarea {
   height: 100px;
@@ -494,10 +484,13 @@ width: auto;
   align-items: center;
 }
 
-.mobile-menu .menu-header .logo {
+.mobile-menu .menu-header {
   max-height: 40px;
 }
-
+@media (max-width: 600px) .logo {
+    max-height: 18px;
+    width: auto;
+  }
 .close-icon {
   font-size: 36px;
   color: #fff;
@@ -639,17 +632,3 @@ a[href^="tel"] {
     color: white !important;
     text-decoration: none !important;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-

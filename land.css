@@ -30,7 +30,12 @@ body {
   max-height: 25px;
   width: auto;
 }
-
+@media (max-width: 600px) {
+  .logo {
+    max-height: 18px;
+    width: auto;
+  }
+}
 .nav {
   margin-left: auto;
   display: flex;
@@ -102,10 +107,15 @@ body {
   align-items: center;
 }
 
-.mobile-menu .menu-header .logo {
+.mobile-menu .menu-header {
   max-height: 40px;
 }
-
+@media (max-width: 600px) {
+  .logo {
+    max-height: 18px;
+    width: auto;
+  }
+}
 .close-icon {
   font-size: 36px;
   color: #fff;
@@ -201,7 +211,16 @@ body.no-scroll {
   max-width: 500px;
   height: auto;
 }
-
+@media (max-width: 768px){
+.hero-image {
+  margin-top: 100px;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 65px;
+}
+}
 .contact-form {
   margin-top: 100px;
   flex: 1;
@@ -308,5 +327,43 @@ margin-bottom: 10px;
   .footer-left,
   .footer-right {
     text-align: center;
+  }
+}
+/* Mobile: Make contact form smaller and centered */
+@media (max-width: 768px) {
+
+  .hero-form {
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+  }
+
+  .hero-image img {
+    width: 70%;
+    max-width: 280px;
+    margin: 20px auto;
+    display: block;
+     margin-bottom:-65px;
+  }
+
+  /* Contact form smaller + centered */
+  .contact-form {
+    width: 80%;          /* smaller */
+    max-width: 300px;    /* reduce width */
+    margin: 0 auto;      /* center */
+    padding: 0;
+    text-align: center;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;         /* full inside the small box */
+  }
+
+  .contact-form button {
+    width: 50%;
+    margin: 15px auto 0 auto;
+    display: block;
+     margin-bottom:65px;
   }
 }

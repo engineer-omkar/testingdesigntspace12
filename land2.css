@@ -30,7 +30,12 @@ body {
   max-height: 25px;
   width: auto;
 }
-
+@media (max-width: 600px) {
+  .logo {
+    max-height: 18px;
+    width: auto;
+  }
+}
 .nav {
   margin-left: auto;
   display: flex;
@@ -102,10 +107,15 @@ body {
   align-items: center;
 }
 
-.mobile-menu .menu-header .logo {
+.mobile-menu .menu-header {
   max-height: 40px;
 }
-
+@media (max-width: 600px) {
+  .logo {
+    max-height: 18px;
+    width: auto;
+  }
+}
 .close-icon {
   font-size: 36px;
   color: #fff;
@@ -308,5 +318,55 @@ margin-bottom: 10px;
   .footer-left,
   .footer-right {
     text-align: center;
+  }
+}
+/* Mobile — Make contact form smaller, reduced width & centered */
+@media (max-width: 768px) {
+
+  .hero-form {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 0;
+  }
+
+  /* Image smaller & centered */
+  .hero-image {
+    margin: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom:35px;
+  }
+
+  .hero-image img {
+    width: 70%;
+    max-width: 280px;
+  }
+
+  /* Contact form small box */
+  .contact-form {
+    width: 80%;           /* smaller width */
+    max-width: 280px;     /* reduced */
+    margin: 0 auto;       /* centered */
+    padding: 0;
+    text-align: center;
+  }
+
+  .contact-form form {
+    align-items: center;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .contact-form button {
+    width: 60%;
+    margin: 15px auto 0 auto;
+    display: block;
+     margin-bottom:35px;
   }
 }

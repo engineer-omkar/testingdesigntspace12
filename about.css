@@ -40,7 +40,12 @@ body {
   max-height: 25px;
   width: auto;
 }
-
+@media (max-width: 600px) {
+  .logo {
+    max-height: 18px;
+    width: auto;
+  }
+}
 .nav {
   margin-left: auto;
   display: flex;
@@ -112,10 +117,13 @@ body {
   align-items: center;
 }
 
-.mobile-menu .menu-header .logo {
+.mobile-menu .menu-header {
   max-height: 40px;
 }
-
+@media (max-width: 600px) .logo {
+    max-height: 18px;
+    width: auto;
+  }
 .close-icon {
   font-size: 36px;
   color: #fff;
@@ -288,7 +296,7 @@ position: relative;
 }
 @media (max-width: 600px) {
   .choose{
- margin-top: 15px;
+ margin-top: -98px;
   }
 }
 .choose1{
@@ -406,7 +414,18 @@ margin-bottom: 50px;
   color: #fff;
   text-align:left;
 }
-
+@media (max-width: 600px) {
+   .contact-form input,
+  .contact-form textarea {width: 60%;
+  max-width:500px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #000;
+  color: #fff;
+  text-align:left;
+  }
+}
 .contact-form textarea {
   height: 100px;
 }
@@ -487,4 +506,8 @@ margin-bottom: 10px;
   .footer-right {
     text-align: center;
   }
+}
+a[href^="tel"] {
+    color: white !important;
+    text-decoration: none !important;
 }
