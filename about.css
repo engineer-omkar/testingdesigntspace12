@@ -265,7 +265,7 @@ body.no-scroll {
     }
 
     .content1 p {
-        font-size: 1.5rem;
+        font-size: 1.2rem;
     }
 }
 
@@ -289,6 +289,25 @@ body.no-scroll {
     .why-choose {
         margin-top: -80px;
     }
+    .why-choose ul {
+    list-style: none;
+    padding: 0;
+font-size: 1rem;
+}
+
+.why-choose ul li {
+    font-size: 18px;
+    padding: 8px 0;
+font-size: 1rem;
+}
+    .choose {
+    font-family: 'MyCustomFont', sans-serif;
+    font-size: 1rem;
+    color: #AD7946;
+    margin-top: 0;
+    position: relative;
+    z-index: 1;
+}
 }
 /* Sections */
 .why-choose,
