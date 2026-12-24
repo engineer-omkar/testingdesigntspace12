@@ -201,7 +201,7 @@ body.no-scroll {
 .hero {
     position: relative;
     width: 100%;
-    height: 100vh;
+    height: 65vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -223,7 +223,6 @@ body.no-scroll {
 .content1 {
     font-size: 1.5rem;
 }
-
 /* Background Image */
 .bg-img {
     position: absolute;
@@ -249,7 +248,7 @@ body.no-scroll {
 }
 
 .content h1 {
-    font-size: 1.5em;
+    font-size: 1.5rem;
     color: #FFFFFF;
     font-family: 'MyCustomFont', sans-serif;
     margin-bottom: 20px;
@@ -266,11 +265,31 @@ body.no-scroll {
     }
 
     .content1 p {
-        font-size: 1rem;
+        font-size: 1.5rem;
     }
 }
 
+/* Make Why Choose Us overlap the About hero */
+.why-choose {
+    position: relative;
+    z-index: 2;
+    margin-top: -65px;
+    padding-top: 50px;
+    background: transparent;
+}
 
+/* Keep the next section properly spaced */
+.who-we-are {
+    position: relative;
+    z-index: 2;
+}
+
+/* Responsive adjustment */
+@media (max-width: 768px) {
+    .why-choose {
+        margin-top: -80px;
+    }
+}
 /* Sections */
 .why-choose,
 .who-we-are,
@@ -291,16 +310,18 @@ body.no-scroll {
 .why-choose ul {
     list-style: none;
     padding: 0;
+font-size: 1.5rem;
 }
 
 .why-choose ul li {
     font-size: 18px;
     padding: 8px 0;
+font-size: 1.5rem;
 }
 
 .choose {
     font-family: 'MyCustomFont', sans-serif;
-    font-size: 1.2rem;
+    font-size: 1.5rem;
     color: #AD7946;
     margin-top: 0;
     position: relative;
@@ -309,7 +330,7 @@ body.no-scroll {
 
 .choose1 {
     font-family: 'MyCustomFont', sans-serif;
-    font-size: 1.2rem;
+    font-size: 1.5rem;
     color: #ccc;
     margin-top: 20px;
     position: relative;
@@ -336,14 +357,14 @@ body.no-scroll {
 /* Who We Are */
 .text1 {
     font-family: 'MyCustomFont', sans-serif;
-    font-size: 1.2rem;
+    font-size: 1.5rem;
     color: #AD7946;
     margin-top: 20px;
 }
 
 .text {
     font-family: 'MyCustomFont', sans-serif;
-    font-size: 1.2rem;
+    font-size: 1.5rem;
     color: #ccc;
     margin-top: 20px;
 }
